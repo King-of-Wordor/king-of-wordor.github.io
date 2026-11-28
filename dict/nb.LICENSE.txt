@@ -1,0 +1,22 @@
+nb.kowd - the Norwegian Bokmål word list of King of Wordor (RamTek)
+
+The words come from the Norwegian Bokmål spelling word list nb_NO.dic of
+LibreOffice's Norwegian dictionaries 3.0 (maintainer Lars Bungum; LibreOffice
+dictionaries, https://github.com/LibreOffice/dictionaries, commit
+32b006a2c22a4ac7e8ed3f03346f7b3d85a970a4, no/nb_NO.dic), which is made of:
+
+- Ordbanken, © Nasjonalbiblioteket / Språkbanken, licensed under CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/);
+- "Nyordsliste etter revisjonen av Bokmålsordboka (2018–2024)", distributed by
+  CLARINO Bergen (http://hdl.handle.net/11509/152), licensed under CLARIN
+  PUB +BY (http://urn.fi/urn:nbn:fi:lb-2019071721); acknowledgement: Kultur-
+  og likestillingsdepartementet.
+
+Its affix file (GPL) is not used.
+
+Changes made: lowercased, forms with capitals (names, abbreviations) left out,
+forms with a hyphen or other marks left out, forms longer than 15 or shorter
+than 3 letters left out. Word commonness comes from counts over Tatoeba
+sentences (https://tatoeba.org, CC BY 2.0 FR). The file is the game's compact
+sorted word-list format (KOWD): a header, one commonness nibble per word, then
+the words in sorted order, one per line, in UTF-8.
