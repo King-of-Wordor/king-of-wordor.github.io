@@ -1,0 +1,44 @@
+ru.kowd - the Russian word list of King of Wordor (RamTek)
+
+MODIFIED VERSION. This list is generated from ru_RU, the Russian spelling
+dictionary by Alexander I. Lebedev, as packaged in LibreOffice dictionaries
+(https://github.com/LibreOffice/dictionaries, commit
+32b006a2c22a4ac7e8ed3f03346f7b3d85a970a4, ru_RU/ru_RU.aff and ru_RU.dic). It is
+not the original: word forms were generated from the dictionary's affix rules,
+lowercased, ё written е, forms with capitals (names, abbreviations) left out,
+forms longer than 15 or shorter than 3 letters left out, and only the forms of
+words seen in use in Tatoeba sentences (https://tatoeba.org, CC BY 2.0 FR) kept
+beside every word's base form. The file is the game's compact sorted
+word-list format (KOWD). The name of Alexander I. Lebedev is not used to
+endorse or promote this game.
+
+The original's terms, as its README_ru_RU.txt gives them:
+
+Copyright (c) 1997-2008, Alexander I. Lebedev
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the distribution.
+* Modified versions must be clearly marked as such.
+* The name of Alexander I. Lebedev may not be used to endorse or promote
+  products derived from this software without specific prior written
+  permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
